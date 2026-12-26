@@ -25,6 +25,8 @@ ureq = "3"
 
 [profile.dev]
 opt-level = 2
+# Line tables keep file:line in backtraces at a fraction of the disk use of full debug info.
+debug = "line-tables-only"
 
 [profile.test]
 opt-level = 2
